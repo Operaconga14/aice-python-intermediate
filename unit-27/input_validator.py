@@ -10,7 +10,7 @@ def input_valid():
                 raise TypeError("{age} is s string value not number")
            
             return age
-        except (ValueError, TypeError):
+        except ValueError:
             print( "Invalid input! Please enter a number.")
 
 
